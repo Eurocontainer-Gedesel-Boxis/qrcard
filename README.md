@@ -2,7 +2,9 @@
 
 Página de presentación para feria. Sitio estático (sin servidor, sin compilación): se publica tal cual en GitHub Pages.
 
-**Dirección definitiva:** https://eurocontainer-gedesel-boxis.github.io/qrcard/
+**La web se ha movido a https://eurocontainer-gedesel-boxis.github.io/** (repositorio `eurocontainer-gedesel-boxis.github.io`), para que Google muestre el nombre del sitio y el símbolo y no «qrcard».
+
+Este repositorio se mantiene solo para que sigan funcionando las direcciones antiguas: `index.html` redirige a la nueva dirección (los QR de las tarjetas de la feria apuntan a https://eurocontainer-gedesel-boxis.github.io/qrcard/) y aquí siguen los GIF de la firma de Outlook (`assets/firma-ruben-ruiz-boxis-v*.gif`), que ya están pegados en correos. **No borres este repositorio ni esos GIF.** El resto del contenido de abajo describe la web, que ahora se edita en el repositorio nuevo.
 
 ## Estructura
 
